@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3665-twisted-mirror-path-count](https://github.com/SHYAM69-C/DSA/tree/master/3665-twisted-mirror-path-count) |
 | [3668-restore-finishing-order](https://github.com/SHYAM69-C/DSA/tree/master/3668-restore-finishing-order) |
 | [3693-climbing-stairs-ii](https://github.com/SHYAM69-C/DSA/tree/master/3693-climbing-stairs-ii) |
+| [3701-compute-alternating-sum](https://github.com/SHYAM69-C/DSA/tree/master/3701-compute-alternating-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SHYAM69-C/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SHYAM69-C/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3838-weighted-word-mapping](https://github.com/SHYAM69-C/DSA/tree/master/3838-weighted-word-mapping) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2810-faulty-keyboard](https://github.com/SHYAM69-C/DSA/tree/master/2810-faulty-keyboard) |
 | [3360-stone-removal-game](https://github.com/SHYAM69-C/DSA/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SHYAM69-C/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3701-compute-alternating-sum](https://github.com/SHYAM69-C/DSA/tree/master/3701-compute-alternating-sum) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/SHYAM69-C/DSA/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3838-weighted-word-mapping](https://github.com/SHYAM69-C/DSA/tree/master/3838-weighted-word-mapping) |
 | [3925-concatenate-array-with-reverse](https://github.com/SHYAM69-C/DSA/tree/master/3925-concatenate-array-with-reverse) |
